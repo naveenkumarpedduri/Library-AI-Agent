@@ -63,20 +63,20 @@ Students often struggle to locate the right academic materials in a vast library
 ### User Interface
 >The chat interface where users interact with the agent for queries.
 
-![Library AI Chat Interface](Results/Result_1.png)
+<p align="center"><img src="Results/Result_1.png" alt="Library AI Interface" width="700" height="400"> </P>
 
 ### Result Page 
 >Shows accurate, relevant book recommendations based on the user query.
 
-![Search Result Output](Results/Result_2.png)
+<p align="center"><img src="Results/Result_2.png" alt="Search Result Output" width="700" height="400"> </P>
 
 ### Error Handling 
 > Gracefully rejects out-of-scope queries (e.g., travel or health topics)
 
-![Out-of-scope Error Message](Results/Result_3.png)
+<p align="center"><img src="Results/Result_3.png" alt="Out-of-scope Error Message" width="700" height="400"> </P>
 
 ### Deploying
-![Deploying the Ai Agent](Results/Deployed.png)
+<p align="center"><img src="Results/Deployed.png" alt="Deploying the Ai Agent" width="700" height="400"> </P>
 
 ---
 
